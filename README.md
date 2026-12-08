@@ -1,2 +1,3 @@
 # kishan-demo
-My first git repo
+My first git repository
+Author:Kishan
